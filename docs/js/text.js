@@ -1,0 +1,36 @@
+// Every word on the screen, in Portuguese of Mozambique and in English. Signs on buildings stay in Portuguese, as in Maputo.
+export const TEXT = {
+  pt: {
+    lang: 'Português', tagline: 'Empurra, que há-de pegar!', lead: 'Da Estação Central à Costa do Sol, com o carrinho cheio de cocos e pelo meio dos carros.',
+    loading: 'A carregar os cocos…', start: 'Começar a corrida', who: 'Quem vai empurrar?', win: 'Quem ganha?', first: 'Quem chegar primeiro', sales: 'Quem vender mais', level: 'Trânsito e adversários', easy: 'Calmo', normal: 'Normal', hard: 'Hora de ponta',
+    firstNote: 'Vender ajuda: o carrinho fica mais leve e recuperas fôlego.', salesNote: 'Conta o dinheiro. O mercado fecha 30 segundos depois do primeiro chegar.',
+    traits: { zito: 'Equilibrado em tudo.', nelinha: 'Fôlego para dar e vender.', abel: 'Mestre a passar entre os carros.', dino: 'O mais rápido, mas cansa-se cedo.', rosa: 'Forte e segura.' },
+    how: 'Como se joga', close: 'Fechar', credits: 'Créditos', sound: 'Som', music: 'Música', on: 'ligado', off: 'desligado', onF: 'ligada', offF: 'desligada', pause: 'Pausa', resume: 'Continuar', restart: 'Recomeçar', menu: 'Menu', again: 'Outra corrida', best: 'O teu melhor tempo', bestSales: 'As tuas melhores vendas',
+    keys: [['← →', 'Virar'], ['↑ ou espaço', 'Tchova! Empurrar com força (gasta fôlego)'], ['↓', 'Travar'], ['E', 'Beber um coco: enche o fôlego, mas é um coco a menos para vender'], ['P', 'Pausa'], ['M', 'Som']],
+    touch: 'No telemóvel: arrasta o polegar esquerdo para virar e usa os botões à direita.',
+    tips: ['O carrinho anda sozinho. Tu escolhes por onde passar.', 'Para vender, passa devagar junto do cliente, até o círculo ficar verde.', 'Alguém com um coco por cima do carro? Fica um instante ao lado da janela.', 'Há espaço entre as duas filas de carros. É apertado, mas dá.', 'No vermelho, os carros das ruas ao lado passam mesmo.', 'Carrega em empurrar no instante do «Tchova!» e arrancas a voar.'],
+    pos: ['1.º', '2.º', '3.º', '4.º', '5.º'], breath: 'Fôlego', nuts: 'cocos', brake: 'Travar', drink: 'Beber', push: 'Tchova!',
+    go: 'TCHOVA!', launch: 'Pegou!', crash: ['Eish!', 'Epá, cuidado!', 'Ai, os cocos!'], hole: 'Buraco!', tired: 'Sem fôlego', fast: 'Mais devagar para vender', drinkSay: 'Que fresquinho!', noNuts: 'Vendeste tudo!', overtook: 'Passaste para', finish: 'Chegaste!', early: 'Cedo demais!', closes: 'O mercado fecha em',
+    zone: { baixa: 'Baixa', polana: 'Polana', hill: 'Descida para a Marginal', marginal: 'Avenida Marginal', costa: 'Costa do Sol' },
+    won: 'Ganhaste!', podium: 'Subiste ao pódio!', lost: 'Para a próxima pega!', table: ['', 'Vendedor', 'Tempo', 'Cocos', 'Vendas'], late: 'não chegou', skip: 'Ver resultado', newBest: 'Novo recorde!', you: 'tu', rotate: '',
+    creditText: ['Um jogo de Maningue Nice Studios.', 'O nome vem do changana: tchova xita duma, «empurra que há-de pegar». É assim que se chama, com carinho, ao carrinho de mão em Moçambique.', 'A ordem dos lugares é a de Maputo. As distâncias e as curvas foram encurtadas para uma corrida de cerca de três minutos e meio. As pessoas são inventadas.', 'Desenho, sons e música feitos por código. Biblioteca three.js (MIT). Letras Lilita One e Instrument Sans (SIL OFL).'],
+    roles: ['Gestor da equipa', 'Líder de design de jogo', 'Líder de testes'], noGL: 'Este navegador não consegue mostrar gráficos 3D. Experimenta uma versão recente do Chrome, Edge, Firefox ou Safari.',
+  },
+  en: {
+    lang: 'English', tagline: 'Push it and it will start!', lead: 'From the Central Station to Costa do Sol, with a cart full of coconuts, right between the cars.',
+    loading: 'Loading the coconuts…', start: 'Start the race', who: 'Who is pushing?', win: 'How do you win?', first: 'First to arrive', sales: 'Most coconuts sold', level: 'Traffic and rivals', easy: 'Calm', normal: 'Normal', hard: 'Rush hour',
+    firstNote: 'Selling helps: the cart gets lighter and you get your breath back.', salesNote: 'Money counts. The market closes 30 seconds after the first cart arrives.',
+    traits: { zito: 'Good at everything.', nelinha: 'Breath to spare.', abel: 'A master at slipping between cars.', dino: 'The fastest, but soon tired.', rosa: 'Strong and steady.' },
+    how: 'How to play', close: 'Close', credits: 'Credits', sound: 'Sound', music: 'Music', on: 'on', off: 'off', onF: 'on', offF: 'off', pause: 'Paused', resume: 'Carry on', restart: 'Start again', menu: 'Menu', again: 'Race again', best: 'Your best time', bestSales: 'Your best sales',
+    keys: [['← →', 'Steer'], ['↑ or space', 'Tchova! Push hard (uses breath)'], ['↓', 'Brake'], ['E', 'Drink a coconut: fills your breath, but that is one less to sell'], ['P', 'Pause'], ['M', 'Sound']],
+    touch: 'On a phone: drag your left thumb to steer and use the buttons on the right.',
+    tips: ['The cart keeps rolling by itself. You choose the way through.', 'To sell, pass slowly beside the customer, until the circle turns green.', 'A coconut above a car? Stay beside its window for a moment.', 'There is room between the two rows of cars. It is tight, but it works.', 'On red, cars from the side streets really do come through.', 'Push at the very moment of “Tchova!” and you take off flying.'],
+    pos: ['1st', '2nd', '3rd', '4th', '5th'], breath: 'Breath', nuts: 'coconuts', brake: 'Brake', drink: 'Drink', push: 'Tchova!',
+    go: 'TCHOVA!', launch: 'It started!', crash: ['Eish!', 'Watch out!', 'Oh no, the coconuts!'], hole: 'Pothole!', tired: 'Out of breath', fast: 'Slow down to sell', drinkSay: 'So refreshing!', noNuts: 'Sold out!', overtook: 'Up to', finish: 'You made it!', early: 'Too early!', closes: 'The market closes in',
+    zone: { baixa: 'Baixa, downtown', polana: 'Polana', hill: 'Down to the Marginal', marginal: 'Avenida Marginal', costa: 'Costa do Sol' },
+    won: 'You won!', podium: 'You made the podium!', lost: 'Next time it will start!', table: ['', 'Seller', 'Time', 'Coconuts', 'Sales'], late: 'too late', skip: 'See the result', newBest: 'New record!', you: 'you', rotate: '',
+    creditText: ['A game by Maningue Nice Studios.', 'The name is Changana: tchova xita duma, “push it and it will start”. That is what Mozambicans fondly call the handcart.', 'The order of the places is the real Maputo. Distances and bends were shortened for a race of about three and a half minutes. The people are invented.', 'Drawing, sounds and music made by code. three.js library (MIT). Lettering in Lilita One and Instrument Sans (SIL OFL).'],
+    roles: ['Manager of the Team', 'Game Designer Lead', 'Test Lead'], noGL: 'This browser cannot show 3D graphics. Try a recent Chrome, Edge, Firefox or Safari.',
+  },
+};
+export const TEAM = ['Natu', 'Vivianne', 'Carlos'];

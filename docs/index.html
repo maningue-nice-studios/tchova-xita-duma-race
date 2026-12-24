@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-MZ">
+<head>
+<meta charset="utf-8">
+<title>Tchova Xita Duma Race!!</title>
+<meta name="claude:search" content="A 3D street racing game for one player. You push a handcart full of coconuts through Maputo, dodge cars, sell coconuts to people on the pavement and race four rivals from the railway station to Costa do Sol. Bright, low-poly, late afternoon light. Handcart race, cart racer, arcade runner, in Portuguese and English.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#b3261a">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="Tchova Xita Duma Race!!"></canvas>
+<div id="hud" hidden>
+  <div id="rank"><b id="pos"></b><span id="of"></span></div>
+  <div id="line"><i id="fill"></i><div id="dots"></div><p id="zone"></p></div>
+  <div id="bag"><p><b id="money"></b> MT</p><p><b id="nuts"></b> <span id="nutsWord"></span></p><p id="time"></p></div>
+  <button id="pauseBtn" type="button"><svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+  <div id="breath"><span></span><div><i></i></div></div>
+  <p id="closing" hidden></p>
+  <p id="say" aria-live="polite"></p>
+  <div id="pops"></div>
+  <div id="stick"><i></i></div>
+  <div id="pads"><button id="drinkBtn" type="button"></button><button id="brakeBtn" type="button"></button><button id="pushBtn" type="button"></button></div>
+  <button id="skip" type="button" hidden></button>
+</div>
+<main id="menu" hidden></main>
+<div id="sheet" hidden></div>
+<div id="load"><h1>Tchova Xita Duma Race!!</h1><p></p></div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
