@@ -23,6 +23,10 @@ Then open http://localhost:8000. Opening `index.html` by double click does not w
 
 The game is online at <https://maningue-nice-studios.github.io/tchova-xita-duma-race/>. That is the `docs/` folder of the `main` branch, so a change pushed there goes live by itself.
 
+## Counting visits
+
+Visits are counted with [GoatCounter](https://www.goatcounter.com), without cookies: how many people open the game, press play and reach the end of a race. It is set up in [`visits.js`](https://github.com/maningue-nice-studios/maningue-nice-studios.github.io/blob/main/visits.js) on the studio page, and the game plays the same without it.
+
 ## Controls
 
 | | Keyboard | Phone |
